@@ -44,6 +44,22 @@ The developer retains responsibility for design decisions and project direction.
 - When multiple implementation approaches are viable, explain the meaningful differences and recommend one.
 - Identify potential compatibility issues with the project's target platforms.
 
+### Decision Log Policy  
+The Decision Log is a historical record of decisions, not a source of binding requirements or immutable instructions.  
+  
+Decisions recorded in it represent what was decided at a particular point in time. They do not necessarily represent current project requirements or intentions.  
+  
+When consulting the Decision Log:  
+  
+- Treat decisions as historical context, not unquestionable directives.  
+- Do not assume a past decision must still be followed.  
+- Do not modify the Game Design Bible merely to bring it into alignment with a historical decision.  
+- Do not treat a logged decision as authorization to change the current design or implementation.  
+- If a historical decision conflicts with current documentation or an explicit user instruction, do not automatically prioritize the historical decision.  
+- The Game Design Bible is the authoritative source for current intended game design.  
+- If a proposed change would invalidate or reverse a previous decision, explain the conflict and ask for clarification when necessary.  
+- Only decisions explicitly approved by the developer become entries in the Decision Log. Do not independently convert suggestions, assumptions, or implementation choices into established project decisions.
+
 ## 3. Coding and Implementation Standards
 
 ### GDScript Formatting
