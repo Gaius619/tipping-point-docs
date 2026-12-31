@@ -97,3 +97,5 @@ The Alpha testing settings will expose whether stack freezing is enabled. This w
 Add entries when a significant decision is made.
 
 Do not add every implementation task or minor adjustment. Update an existing entry when a decision changes, and mark the previous entry as superseded when appropriate.
+
+.gitignore test
